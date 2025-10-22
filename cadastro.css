@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(185, 248, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;
+}
+
+.container {
+    background-color: rgb(228, 198, 255);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 350px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-form h2 {
+    text-align: center;
+    margin-bottom: 18px;
+    margin-top: 0px;
+}
+
+.input-group {
+    margin-bottom: auto;
+    margin-top: 8px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    max-width: 330px ;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.input-group input:hover {
+    transform: scale(1.02);
+}
+
+.input-group input:focus {
+    border-color: #046ee0;
+    outline: none;
+    box-shadow: 0 0 5px rgba(4, 110, 224, 0.5);
+}
+
+.btn {
+    background-color: rgb(118, 238, 198);
+    color: black;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 17px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+    margin-left: 75px ;
+    width: 100%;
+    max-width: 200px;
+    box-shadow: #ff0909;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: rgb(147, 243, 227);
+}
+
+.social-login {
+    text-align: center;
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+
+.social-btn {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.social-btn.google {
+    background-color: #db4437;
+    color: white;
+}
+
+.social-btn.facebook {
+    background-color: rgb(46, 134, 235);
+    color: white;    
+}
+
+.social-btn.google:hover {
+    background-color: #e67272;
+    transform: scale(1.03);
+}
+
+.social-btn.facebook:hover {
+    background-color: rgb(91, 147, 233);
+    transform: scale(1.03);
+}
+
+.login-link {
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 0px;
+    font-size: 17px;
+}
+
+.login-link a {
+    text-decoration: none;
+    color: #046ee0;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}

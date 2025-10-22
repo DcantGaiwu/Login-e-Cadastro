@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="cadastro.png">
+        <link rel="stylesheet" href="cadastro.css">
+        <title> Cadastro </title>
+    </head>
+    <body>
+        <div class="container">
+            <form class="register-form">
+                <h2>Cadastro</h2>
+                <div class="input-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Senha:</label>
+                    <input type="text" id="password" name="password" required>                   
+                </div>
+                <div class="input-group">
+                    <label for="password">Confirme a Senha:</label>
+                    <input type="text" id="password" name="password" required>                   
+                </div>
+                <div class="input-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="number" id="telefone" name="telefone">
+                </div>
+                <button type="submit" class="btn">Cadastrar</button>
+                <div class="social-login">
+                    <p>Ou cadastre-se com:</p>
+                    <button type="button" class="social-btn google">Google</button>
+                    <button type="button" class="social-btn facebook">Faceboook</button>
+                </div>
+                <p class="login-link">Já tem conta? <a href="Login.html">Faça Login</a> </p> 
+            </form>
+        </div>
+    </body>
+</html>
